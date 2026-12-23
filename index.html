@@ -446,7 +446,8 @@ input[type=file] { display: none; }
 
 /* ---------- kleuren ---------- */
 .color-palette { display: flex; flex-wrap: wrap; gap: var(--tkk-maat-12); }
-.color-swatch { width: 32px; height: 32px; border: var(--tkk-lijn-dun) solid var(--tkk-web-veld-rand); border-radius: 50%; cursor: pointer; }
+.color-swatch { width: 32px; height: 32px; border: var(--tkk-lijn-dun) solid var(--tkk-web-veld-rand); border-radius: 50%; cursor: pointer; overflow: hidden; }
+.color-swatch img { display: block; width: 100%; height: 100%; }
 .color-swatch:hover { border-color: var(--tkk-kleur-zwart); }
 .color-swatch.active { box-shadow: 0 0 0 2px var(--tkk-kleur-wit), 0 0 0 4px var(--tkk-kleur-zwart); }
 
